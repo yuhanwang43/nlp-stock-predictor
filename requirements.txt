@@ -1,0 +1,19 @@
+# Data collection
+requests==2.31.0
+beautifulsoup4==4.12.2
+yfinance==0.2.36
+praw==7.7.1
+
+# NLP & LLM
+transformers==4.38.2
+torch==2.2.1
+openai==1.12.0
+
+# Data & modelling
+pandas==2.2.1
+numpy==1.26.4
+scikit-learn==1.4.1
+xgboost==2.0.3
+
+# Notebooks
+jupyter==1.0.0
